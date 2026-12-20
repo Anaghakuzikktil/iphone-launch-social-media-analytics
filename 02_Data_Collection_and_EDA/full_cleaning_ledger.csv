@@ -1,0 +1,16 @@
+step,rows_removed,rows_left
+timestamps assumed UTC (no offset supplied): 0 rows,0,25663
+timestamps converted from a non-UTC offset: 487 rows,0,25663
+no readable timestamp at all,0,25663
+client clock ahead of server; server time used instead: 596 rows,0,25663
+outside the collection window (2026-09-01 to 2026-10-16 UTC),0,25663
+exact duplicate rows,12,25651
+same post matched by more than one of a brand's search terms,3472,22179
+same author reposting identical text,815,21364
+no text and no link headline (nothing to analyse),23,21341
+deleted or taken down since the pull (re-checked 2026-10-20 00:46 UTC),2,21339
+handle.invalid kept: 62 rows from 15 separate accounts,0,21339
+suspected automation (name match or >40 posts; 7 accounts cleared by hand review),5272,16067
+"not English (no ""en"" tag, and untagged text does not read as English)",5988,10079
+brand not named in post text or link headline (matched on unseen content),894,9185
+dual membership kept: 187 posts appear under more than one brand (379 rows),0,9185
